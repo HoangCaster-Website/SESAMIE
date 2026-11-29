@@ -613,8 +613,12 @@ function syncBookStateFromFlip(pageIndex, sourceKey) {
 function createBookFlip(target, key, options = {}) {
   if (!target || !usePageFlipBook()) return null;
 
+  const flipTarget = document.createElement("div");
+  flipTarget.append(...target.children);
+  target.append(flipTarget);
+
   const PageFlip = window.St.PageFlip;
-  const instance = new PageFlip(target, {
+  const instance = new PageFlip(flipTarget, {
     width: options.width ?? 320,
     height: options.height ?? 450,
     size: "stretch",
@@ -632,7 +636,7 @@ function createBookFlip(target, key, options = {}) {
     startPage: state.bookPage
   });
 
-  instance.loadFromHTML(target.querySelectorAll(".menu-book-page"));
+  instance.loadFromHTML(flipTarget.querySelectorAll(".menu-book-page"));
   target.classList.add("is-pageflip");
 
   if (instance.on) {
@@ -652,8 +656,6 @@ function createBookFlip(target, key, options = {}) {
 
 function initBookFlipInstances() {
   if (!usePageFlipBook()) return;
-
-  destroyBookFlips();
 
   bookFlips.preview = createBookFlip(elements.menuBook, "preview", {
     width: 300,
@@ -690,6 +692,7 @@ function ensureModalBookFlip() {
 }
 
 function renderMenuBook() {
+  destroyBookFlips();
   const markup = usePageFlipBook() ? getBookPagesMarkup() : getScrollBookMarkup();
 
   if (elements.menuBook) {
@@ -703,8 +706,8 @@ function renderMenuBook() {
 
   if (usePageFlipBook()) {
     initBookFlipInstances();
+    if (state.bookModalOpen) ensureModalBookFlip();
   } else {
-    destroyBookFlips();
     updateBookIndicators();
   }
 }

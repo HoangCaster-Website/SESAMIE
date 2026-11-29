@@ -1062,6 +1062,10 @@ button {
   pointer-events: auto;
 }
 
+.book-modal {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .option-modal-card {
   width: min(720px, 100%);
   padding: 1.5rem;
@@ -1096,6 +1100,10 @@ button {
   max-height: calc(100dvh - 2rem);
   overflow: auto;
   padding: 1.5rem;
+}
+
+.book-modal-shell .icon-button {
+  flex-shrink: 0;
 }
 
 .menu-image-modal-shell {
@@ -1755,6 +1763,12 @@ button {
   .px-margin-desktop {
     padding-left: 1rem !important;
     padding-right: 1rem !important;
+  }
+
+  #menu .glass-panel .text-headline-lg {
+    font-size: clamp(1.5rem, 6.5vw, 2.5rem);
+    line-height: 1.15;
+    overflow-wrap: anywhere;
   }
 
   .menu-book-preview {
