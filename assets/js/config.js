@@ -214,6 +214,7 @@ export const UI_COPY = {
       vegan: "Vegan",
       spicy: "Leicht scharf",
       glutenFree: "Glutenfrei",
+      glutenFreeOnRequest: "Glutenfrei auf Anfrage",
       recommended: "Empfehlung"
     }
   },
@@ -401,6 +402,7 @@ export const UI_COPY = {
       vegan: "Vegan",
       spicy: "Mildly spicy",
       glutenFree: "Gluten free",
+      glutenFreeOnRequest: "Gluten free on request",
       recommended: "Recommended"
     }
   }

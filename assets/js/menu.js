@@ -25,6 +25,7 @@ function normalizeTags(tags = []) {
     mildly_spicy: "spicy",
     spicy: "spicy",
     gluten_free: "glutenFree",
+    gluten_free_on_request: "glutenFreeOnRequest",
     glutenFree: "glutenFree",
     recommended: "recommended"
   };

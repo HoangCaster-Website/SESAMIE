@@ -3484,23 +3484,22 @@
       "name_original_schema": "Sushi Menü"
     },
     {
+      "name": "Mittagsangebot – Udon Wok",
+      "category": "Mittagsangebot",
+      "service_hours": "Mo.–Fr. 11:30–15:00 Uhr, außer an Feiertagen",
+      "items": [
+        { "name": "M1. Chicken Udon", "price_display": "11,90", "price_eur": 11.9, "ingredients": ["Gebratene Udon-Nudeln", "Gemüse", "Salat", "Dunkle SESAMIE-Sauce"], "tags": ["mildly_spicy"] },
+        { "name": "M2. Beef Udon", "price_display": "12,90", "price_eur": 12.9, "ingredients": ["Gebratene Udon-Nudeln", "Gemüse", "Salat", "Dunkle SESAMIE-Sauce"], "tags": ["mildly_spicy"] },
+        { "name": "M3. Tofu Udon", "price_display": "10,90", "price_eur": 10.9, "ingredients": ["Gebratene Udon-Nudeln", "Gemüse", "Salat", "Dunkle SESAMIE-Sauce"], "tags": ["mildly_spicy", "vegan"] }
+      ]
+    },
+    {
       "name": "Mittagsangebot – Lunch Bowl",
       "category": "Mittagsangebot",
       "service_hours": "Mo.–Fr. 11:30–15:00 Uhr, außer an Feiertagen",
       "items": [
-        { "name": "M1. Chicken Bowl", "price_display": "10,90", "price_eur": 10.9, "ingredients": ["Reis", "Salat", "Avocado", "Gurke", "Edamame", "Paprika", "Karotten", "Sesamsauce"] },
-        { "name": "M2. Duck Bowl", "price_display": "11,90", "price_eur": 11.9, "description": "Gebratene Barbarie-Ente", "ingredients": ["Reis", "Salat", "Avocado", "Gurke", "Edamame", "Paprika", "Karotten", "Sesamsauce"] },
-        { "name": "M3. Veggie Bowl", "price_display": "10,90", "price_eur": 10.9, "ingredients": ["Reis", "Salat", "Avocado", "Gurke", "Edamame", "Paprika", "Karotten", "Sesamsauce"], "tags": ["vegan"], "description": "Gebratenes veganes Hähnchen & Tofu" }
-      ]
-    },
-    {
-      "name": "Mittagsangebot – SESAMIE Wok",
-      "category": "Mittagsangebot",
-      "service_hours": "Mo.–Fr. 11:30–15:00 Uhr, außer an Feiertagen",
-      "items": [
-        { "name": "M4. SESAMIE Chicken", "price_display": "10,90", "price_eur": 10.9, "ingredients": ["Gebratenes Gemüse", "SESAMIE Signature-Dunkelsauce", "Salat", "Reis"], "tags": ["mildly_spicy"] },
-        { "name": "M5. SESAMIE Duck", "price_display": "11,90", "price_eur": 11.9, "description": "Gebratene Barbarie-Ente", "ingredients": ["Gebratenes Gemüse", "SESAMIE Signature-Dunkelsauce", "Salat", "Reis"], "tags": ["mildly_spicy"] },
-        { "name": "M6. SESAMIE Veggie", "price_display": "10,90", "price_eur": 10.9, "ingredients": ["Gebratenes Gemüse", "SESAMIE Signature-Dunkelsauce", "Salat", "Reis"], "tags": ["vegan", "mildly_spicy"], "description": "Gebratenes veganes Hähnchen & Tofu" }
+        { "name": "M4. Chicken Bowl", "price_display": "10,90", "price_eur": 10.9, "ingredients": ["Reis", "Salat", "Avocado", "Gurke", "Edamame", "Paprika", "Karotten", "Sesamsauce"], "tags": ["gluten_free_on_request"] },
+        { "name": "M5. Veggie Bowl", "price_display": "10,90", "price_eur": 10.9, "ingredients": ["Reis", "Salat", "Avocado", "Gurke", "Edamame", "Paprika", "Karotten", "Sesamsauce"], "tags": ["vegan"], "description": "Gebratenes veganes Hähnchen & Tofu" }
       ]
     },
     {
@@ -3508,18 +3507,19 @@
       "category": "Mittagsangebot",
       "service_hours": "Mo.–Fr. 11:30–15:00 Uhr, außer an Feiertagen",
       "items": [
-        { "name": "M7. Pho Chicken", "price_display": "10,90", "price_eur": 10.9, "ingredients": ["Reisbandnudeln", "Rinder-Hühnerbrühe", "Frühlingszwiebeln", "Koriander"], "tags": ["gluten_free"] },
-        { "name": "M8. Pho Beef", "price_display": "11,90", "price_eur": 11.9, "ingredients": ["Reisbandnudeln", "Rinder-Hühnerbrühe", "Frühlingszwiebeln", "Koriander"], "tags": ["gluten_free"] },
-        { "name": "M9. Pho Tofu", "price_display": "9,90", "price_eur": 9.9, "ingredients": ["Reisbandnudeln", "Rinder-Hühnerbrühe", "Frühlingszwiebeln", "Koriander"], "tags": ["vegan", "gluten_free"], "description": "mit Gemüse & Pilz" }
+        { "name": "M6. Pho Chicken", "price_display": "10,90", "price_eur": 10.9, "ingredients": ["Reisbandnudeln", "Rinder-Hühnerbrühe", "Frühlingszwiebeln", "Koriander"], "tags": ["gluten_free_on_request"] },
+        { "name": "M7. Pho Beef", "price_display": "12,90", "price_eur": 12.9, "ingredients": ["Reisbandnudeln", "Rinder-Hühnerbrühe", "Frühlingszwiebeln", "Koriander"], "tags": ["gluten_free_on_request"] },
+        { "name": "M8. Pho Tofu", "price_display": "9,90", "price_eur": 9.9, "ingredients": ["Reisbandnudeln", "Gemüse", "Pilze", "Gemüsebrühe"], "tags": ["gluten_free_on_request", "vegan"] }
       ]
     },
     {
-      "name": "Mittagsangebot – Massaman Selection",
+      "name": "Mittagsangebot – SESAMIE Wok",
       "category": "Mittagsangebot",
       "service_hours": "Mo.–Fr. 11:30–15:00 Uhr, außer an Feiertagen",
       "items": [
-        { "name": "M10. Chicken Massaman", "price_display": "10,90", "price_eur": 10.9, "ingredients": ["Erdnuss-Curry-Sauce", "Saisonales Gemüse", "Salat", "Reis"], "tags": ["gluten_free"] },
-        { "name": "M11. Tofu Massaman", "price_display": "9,90", "price_eur": 9.9, "ingredients": ["Erdnuss-Curry-Sauce", "Saisonales Gemüse", "Salat", "Reis"], "tags": ["gluten_free", "vegan"] }
+        { "name": "M9. SESAMIE Chicken", "price_display": "10,90", "price_eur": 10.9, "ingredients": ["Gebratenes Gemüse", "SESAMIE Signature-Dunkelsauce", "Salat", "Reis"], "tags": ["mildly_spicy"] },
+        { "name": "M10. SESAMIE Beef", "price_display": "12,90", "price_eur": 12.9, "ingredients": ["Gebratenes Gemüse", "SESAMIE Signature-Dunkelsauce", "Salat", "Reis"], "tags": ["mildly_spicy"] },
+        { "name": "M11. SESAMIE Tofu", "price_display": "9,90", "price_eur": 9.9, "ingredients": ["Gebratenes Gemüse", "SESAMIE Signature-Dunkelsauce", "Salat", "Reis"], "tags": ["mildly_spicy", "vegan"] }
       ]
     },
     {
@@ -3527,8 +3527,8 @@
       "category": "Sushi",
       "service_hours": "Mo.–Fr. 11:30–15:00 Uhr, außer an Feiertagen",
       "items": [
-        { "name": "S1. Mittag Basic Set", "price_display": "11,90", "price_eur": 11.9, "description": "6 Stk. Crunchy Roll | 8 Stk. Lachs Maki" },
-        { "name": "S2. Mittag Vegan Set", "price_display": "10,90", "price_eur": 10.9, "description": "6 Stk. Veggie Crunchy Roll | 8 Stk. Kappa Maki", "tags": ["vegan"] }
+        { "name": "S1. Lunch Basic Set", "price_display": "11,90", "price_eur": 11.9, "description": "6 Stk. Crunchy Roll | 8 Stk. Lachs Maki" },
+        { "name": "S2. Lunch Vegan Set", "price_display": "10,90", "price_eur": 10.9, "tags": ["vegan"], "description": "6 Stk. Veggie Crunchy Roll | 8 Stk. Kappa Maki" }
       ]
     }
   ],
