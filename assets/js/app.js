@@ -815,7 +815,7 @@ function renderMenuCard(item, tagLabels, copy) {
           <div class="menu-category">${item.sectionName}</div>
           <h3>${item.name}</h3>
         </div>
-        <button type="button" class="menu-add" data-add-item="${item.id}" aria-label="${copy.menu.add}">+</button>
+        <button type="button" class="menu-add" data-order-action data-add-item="${item.id}" aria-label="${copy.menu.add}">+</button>
       </div>
       ${ingredientText ? `<p>${ingredientText}</p>` : ""}
       ${detailText}
@@ -977,7 +977,7 @@ function openOptions(item) {
   elements.optionList.innerHTML = item.variants
     .map(
       (variant, index) => `
-        <button type="button" class="option-item" data-option-index="${index}">
+        <button type="button" class="option-item" data-order-action data-option-index="${index}">
           <div>
             <strong>${[variant.name, variant.size].filter(Boolean).join(" - ") || item.name}</strong>
             <div class="option-meta">

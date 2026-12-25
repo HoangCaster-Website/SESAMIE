@@ -24,6 +24,10 @@
   --order-radius: 24px;
 }
 
+.ordering-paused [data-order-action] {
+  display: none !important;
+}
+
 * {
   box-sizing: border-box;
 }

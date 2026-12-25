@@ -7,6 +7,7 @@
   <title>SESAMIE | Bestellen</title>
   <meta name="description"
     content="SESAMIE Online-Bestellung. Alle Gerichte fur die Vorbestellung auf einer separaten, klaren Bestellseite." />
+  <script src="./assets/js/order-schedule.js"></script>
   <script src="./assets/vendor/tailwind-3.4.17.js"></script>
   <link rel="stylesheet" href="./assets/css/fonts.css" />
   <link rel="stylesheet" href="./assets/css/privacy.css" />
@@ -33,7 +34,7 @@
     </div>
   </header>
 
-  <a class="order-cart-button order-ui__button order-direct-button" href="https://www.foodbooking.com/api/fb/8_yjp4"
+  <a class="order-cart-button order-ui__button order-direct-button" data-order-action href="https://www.foodbooking.com/api/fb/8_yjp4"
     aria-label="Online bestellen">
     <span class="order-ui__button-icon" aria-hidden="true">
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"
@@ -79,7 +80,7 @@
           Frisches Sushi, asiatische Klassiker und vegane Spezialitaten - bequem online bestellen. Bei Abholung erhalten
           Sie 10% Rabatt.
         </p>
-        <a class="order-page-cta" href="https://www.foodbooking.com/api/fb/8_yjp4" data-i18n="menu.externalOrderCta">
+        <a class="order-page-cta" data-order-action href="https://www.foodbooking.com/api/fb/8_yjp4" data-i18n="menu.externalOrderCta">
           Jetzt online bestellen
         </a>
       </div>
@@ -156,7 +157,7 @@
           <span data-i18n="order.total">Gesamt</span>
           <strong data-cart-total>0,00 EUR</strong>
         </div>
-        <button class="drawer-submit" data-i18n="order.submit" type="submit">Bestellung senden</button>
+        <button class="drawer-submit" data-order-action data-i18n="order.submit" type="submit">Bestellung senden</button>
       </div>
     </form>
   </aside>
