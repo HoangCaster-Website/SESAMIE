@@ -24,7 +24,8 @@
   --order-radius: 24px;
 }
 
-.ordering-paused [data-order-action] {
+.ordering-paused [data-order-action],
+.ordering-paused [data-reservation-action] {
   display: none !important;
 }
 
